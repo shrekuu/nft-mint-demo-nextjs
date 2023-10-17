@@ -9,19 +9,35 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@ebay/nice-modal-react": "^1.2.13",
+    "@redux-devtools/extension": "^3.2.5",
+    "ahooks": "^3.7.8",
+    "antd": "^5.10.1",
+    "clsx": "^2.0.0",
+    "daisyui": "^3.9.2",
+    "ethers": "5.7.2",
+    "next": "13.5.4",
+    "prettier": "^3.0.3",
+    "prettier-plugin-organize-imports": "^3.2.3",
+    "prettier-plugin-tailwindcss": "^0.5.6",
     "react": "^18",
     "react-dom": "^18",
-    "next": "13.5.4"
+    "react-toastify": "^9.1.3",
+    "tailwind-merge": "^1.14.0",
+    "viem": "^1.16.5",
+    "wagmi": "^1.4.3",
+    "web3": "^4.1.2",
+    "zustand": "^4.4.3"
   },
   "devDependencies": {
-    "typescript": "^5",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "autoprefixer": "^10",
-    "postcss": "^8",
-    "tailwindcss": "^3",
     "eslint": "^8",
-    "eslint-config-next": "13.5.4"
+    "eslint-config-next": "13.5.4",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.3",
+    "typescript": "^5"
   }
 }
